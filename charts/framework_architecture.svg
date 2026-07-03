@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 860" width="100%" height="100%" style="background:#FAFAFA;font-family:Microsoft YaHei,Arial,sans-serif;">
+<defs>
+<marker id="aB" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#1890FF"/></marker>
+<marker id="aG" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#8C8C8C"/></marker>
+<marker id="aP" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#722ED1"/></marker>
+<marker id="aN" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#52C41A"/></marker>
+<filter id="s"><feDropShadow dx="1" dy="2" stdDeviation="2" flood-opacity="0.1"/></filter>
+</defs>
+<text x="470" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#1F1F1F">CDNOW 逻辑框架架构图</text>
+<rect x="20" y="55" width="660" height="95" rx="8" fill="#F0F5FF" stroke="#1890FF" stroke-width="1" stroke-dasharray="4"/>
+<text x="30" y="72" font-size="11" fill="#1890FF" font-weight="bold">▼ 业务目标层</text>
+<rect x="40" y="80" width="190" height="50" rx="6" fill="#1890FF" filter="url(#s)"/>
+<text x="135" y="100" text-anchor="middle" font-size="12" fill="#FFF" font-weight="bold">业务目标 1</text>
+<text x="135" y="118" text-anchor="middle" font-size="11" fill="#FFF">诊断整体健康度</text>
+<line x1="135" y1="130" x2="135" y2="158" stroke="#8C8C8C" stroke-width="1.5" marker-end="url(#aG)"/>
+<rect x="250" y="80" width="190" height="50" rx="6" fill="#1890FF" filter="url(#s)"/>
+<text x="345" y="100" text-anchor="middle" font-size="12" fill="#FFF" font-weight="bold">业务目标 2</text>
+<text x="345" y="118" text-anchor="middle" font-size="11" fill="#FFF">定位留存/转化瓶颈</text>
+<line x1="345" y1="130" x2="345" y2="158" stroke="#8C8C8C" stroke-width="1.5" marker-end="url(#aG)"/>
+<rect x="460" y="80" width="190" height="50" rx="6" fill="#1890FF" filter="url(#s)"/>
+<text x="555" y="100" text-anchor="middle" font-size="12" fill="#FFF" font-weight="bold">业务目标 3</text>
+<text x="555" y="118" text-anchor="middle" font-size="11" fill="#FFF">输出分级运营策略</text>
+<line x1="555" y1="130" x2="555" y2="158" stroke="#8C8C8C" stroke-width="1.5" marker-end="url(#aG)"/>
+<rect x="20" y="158" width="660" height="405" rx="8" fill="#FAFAFA" stroke="#D9D9D9" stroke-width="1"/>
+<text x="30" y="175" font-size="11" fill="#595959" font-weight="bold">▼ 分析维度层（P0→P3优先级）</text>
+<rect x="30" y="210" width="200" height="95" rx="6" fill="#FFF1F0" stroke="#F5222D" stroke-width="1.5" filter="url(#s)"/>
+<text x="40" y="228" font-size="10" fill="#F5222D" font-weight="bold">P0 核心维度</text>
+<text x="130" y="232" text-anchor="middle" font-size="12" fill="#F5222D" font-weight="bold">用户留存分析</text>
+<text x="130" y="255" text-anchor="middle" font-size="10" fill="#595959">· 同期群追踪（3个群组）</text>
+<text x="130" y="273" text-anchor="middle" font-size="10" fill="#595959">· 首月/3月/12月留存曲线</text>
+<text x="130" y="291" text-anchor="middle" font-size="10" fill="#595959">· 留存三段衰减拐点</text>
+<line x1="130" y1="305" x2="130" y2="568" stroke="#8C8C8C" stroke-width="1.5" marker-end="url(#aG)"/>
+<rect x="245" y="210" width="200" height="95" rx="6" fill="#FFF1F0" stroke="#F5222D" stroke-width="1.5" filter="url(#s)"/>
+<text x="255" y="228" font-size="10" fill="#F5222D" font-weight="bold">P0 核心维度</text>
+<text x="345" y="232" text-anchor="middle" font-size="12" fill="#F5222D" font-weight="bold">复购转化漏斗</text>
+<text x="345" y="255" text-anchor="middle" font-size="10" fill="#595959">· 1→2→3→10 转化率链条</text>
+<text x="345" y="273" text-anchor="middle" font-size="10" fill="#595959">· 首单→次单间隔分布</text>
+<text x="345" y="291" text-anchor="middle" font-size="10" fill="#595959">· 37.3%首月内复购</text>
+<line x1="345" y1="305" x2="345" y2="568" stroke="#8C8C8C" stroke-width="1.5" marker-end="url(#aG)"/>
+<rect x="460" y="210" width="200" height="95" rx="6" fill="#FFF1F0" stroke="#F5222D" stroke-width="1.5" filter="url(#s)"/>
+<text x="470" y="228" font-size="10" fill="#F5222D" font-weight="bold">P0 核心维度</text>
+<text x="560" y="232" text-anchor="middle" font-size="12" fill="#F5222D" font-weight="bold">收入结构分析</text>
+<text x="560" y="255" text-anchor="middle" font-size="10" fill="#595959">· 十分位拆解 D1=72.2%</text>
+<text x="560" y="273" text-anchor="middle" font-size="10" fill="#595959">· RFM 8类完整分层</text>
+<text x="560" y="291" text-anchor="middle" font-size="10" fill="#595959">· B2B/B2C 分离</text>
+<line x1="560" y1="305" x2="560" y2="568" stroke="#8C8C8C" stroke-width="1.5" marker-end="url(#aG)"/>
+<rect x="30" y="340" width="200" height="90" rx="6" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.5" filter="url(#s)"/>
+<text x="40" y="358" font-size="10" fill="#FA8C16" font-weight="bold">P1 结构诊断</text>
+<text x="130" y="362" text-anchor="middle" font-size="12" fill="#FA8C16" font-weight="bold">月度趋势分析</text>
+<text x="130" y="385" text-anchor="middle" font-size="10" fill="#595959">· GMV/订单量/AOV走势</text>
+<text x="130" y="403" text-anchor="middle" font-size="10" fill="#595959">· 新老客结构变化</text>
+<text x="130" y="421" text-anchor="middle" font-size="10" fill="#595959">· 活跃买家断崖归因</text>
+<line x1="130" y1="430" x2="130" y2="568" stroke="#8C8C8C" stroke-width="1.5" marker-end="url(#aG)"/>
+<rect x="245" y="340" width="200" height="90" rx="6" fill="#FFF7E6" stroke="#FA8C16" stroke-width="1.5" filter="url(#s)"/>
+<text x="255" y="358" font-size="10" fill="#FA8C16" font-weight="bold">P1 结构诊断</text>
+<text x="345" y="362" text-anchor="middle" font-size="12" fill="#FA8C16" font-weight="bold">生命周期分析</text>
+<text x="345" y="385" text-anchor="middle" font-size="10" fill="#595959">· Engaging/Disengaging</text>
+<text x="345" y="403" text-anchor="middle" font-size="10" fill="#595959">· 沉默回流 +16.2%</text>
+<text x="345" y="421" text-anchor="middle" font-size="10" fill="#595959">· 衰退期预警 36.8%</text>
+<line x1="345" y1="430" x2="345" y2="568" stroke="#8C8C8C" stroke-width="1.5" marker-end="url(#aG)"/>
+<rect x="30" y="460" width="200" height="80" rx="6" fill="#FFFBE6" stroke="#FAAD14" stroke-width="1.5" filter="url(#s)"/>
+<text x="40" y="478" font-size="10" fill="#FAAD14" font-weight="bold">P2 行为洞察</text>
+<text x="130" y="482" text-anchor="middle" font-size="12" fill="#FAAD14" font-weight="bold">购买行为分析</text>
+<text x="130" y="505" text-anchor="middle" font-size="10" fill="#595959">· 星期/间隔时间颗粒度</text>
+<text x="130" y="523" text-anchor="middle" font-size="10" fill="#595959">· 购买序列价格趋势</text>
+<text x="130" y="541" text-anchor="middle" font-size="10" fill="#595959">· 订单金额层级贡献</text>
+<line x1="130" y1="540" x2="130" y2="568" stroke="#8C8C8C" stroke-width="1.5" marker-end="url(#aG)"/>
+<rect x="245" y="460" width="200" height="80" rx="6" fill="#E6FFFB" stroke="#13C2C2" stroke-width="1.5" filter="url(#s)"/>
+<text x="255" y="478" font-size="10" fill="#13C2C2" font-weight="bold">P3 预测建模</text>
+<text x="345" y="482" text-anchor="middle" font-size="12" fill="#13C2C2" font-weight="bold">价值预测模型</text>
+<text x="345" y="505" text-anchor="middle" font-size="10" fill="#595959">· 流失预警 AUC=0.807</text>
+<text x="345" y="523" text-anchor="middle" font-size="10" fill="#595959">· LTV预测 R²=0.40</text>
+<text x="345" y="541" text-anchor="middle" font-size="10" fill="#595959">· 生存分析 K-M曲线</text>
+<line x1="345" y1="540" x2="345" y2="568" stroke="#8C8C8C" stroke-width="1.5" marker-end="url(#aG)"/>
+<rect x="20" y="570" width="660" height="95" rx="8" fill="#F6FFED" stroke="#52C41A" stroke-width="1"/>
+<text x="30" y="587" font-size="11" fill="#52C41A" font-weight="bold">▼ 三层解读法（每段分析必须完成闭环）</text>
+<rect x="35" y="600" width="195" height="50" rx="6" fill="#1890FF" filter="url(#s)"/>
+<text x="132" y="620" text-anchor="middle" font-size="12" fill="#FFF" font-weight="bold">① 客观描述</text>
+<text x="132" y="640" text-anchor="middle" font-size="10" fill="#FFF">只讲数字，不下判断</text>
+<line x1="230" y1="625" x2="250" y2="625" stroke="#1890FF" stroke-width="2" marker-end="url(#aB)"/>
+<rect x="255" y="600" width="195" height="50" rx="6" fill="#FA8C16" filter="url(#s)"/>
+<text x="352" y="620" text-anchor="middle" font-size="12" fill="#FFF" font-weight="bold">② 数据解读</text>
+<text x="352" y="640" text-anchor="middle" font-size="10" fill="#FFF">为什么？规律？关联？</text>
+<line x1="450" y1="625" x2="470" y2="625" stroke="#FA8C16" stroke-width="2" marker-end="url(#aB)"/>
+<rect x="475" y="600" width="195" height="50" rx="6" fill="#52C41A" filter="url(#s)"/>
+<text x="572" y="620" text-anchor="middle" font-size="12" fill="#FFF" font-weight="bold">③ 业务结论</text>
+<text x="572" y="640" text-anchor="middle" font-size="10" fill="#FFF">做什么？预期效果？</text>
+<line x1="547" y1="650" x2="547" y2="695" stroke="#52C41A" stroke-width="2" marker-end="url(#aN)"/>
+<rect x="705" y="55" width="210" height="510" rx="8" fill="#F9F0FF" stroke="#722ED1" stroke-width="1.5"/>
+<text x="810" y="78" text-anchor="middle" font-size="13" fill="#722ED1" font-weight="bold">分析方法库</text>
+<rect x="720" y="95" width="180" height="42" rx="5" fill="#FFF" stroke="#722ED1" stroke-width="1" filter="url(#s)"/>
+<text x="810" y="113" text-anchor="middle" font-size="11" fill="#722ED1" font-weight="bold">RFM 8类分层法</text>
+<text x="810" y="129" text-anchor="middle" font-size="9" fill="#8C8C8C">用户价值分层</text>
+<line x1="720" y1="116" x2="660" y2="230" stroke="#722ED1" stroke-width="1" stroke-dasharray="4,3" opacity="0.4" marker-end="url(#aP)"/>
+<rect x="720" y="150" width="180" height="42" rx="5" fill="#FFF" stroke="#722ED1" stroke-width="1" filter="url(#s)"/>
+<text x="810" y="168" text-anchor="middle" font-size="11" fill="#722ED1" font-weight="bold">统计显著性检验</text>
+<text x="810" y="184" text-anchor="middle" font-size="9" fill="#8C8C8C">卡方/MW/Pearson</text>
+<line x1="720" y1="171" x2="660" y2="230" stroke="#722ED1" stroke-width="1" stroke-dasharray="4,3" opacity="0.4" marker-end="url(#aP)"/>
+<rect x="720" y="205" width="180" height="42" rx="5" fill="#FFF" stroke="#722ED1" stroke-width="1" filter="url(#s)"/>
+<text x="810" y="223" text-anchor="middle" font-size="11" fill="#722ED1" font-weight="bold">购买间隔+流失阈值</text>
+<text x="810" y="239" text-anchor="middle" font-size="9" fill="#8C8C8C">Holdout, 240d判定</text>
+<line x1="720" y1="226" x2="660" y2="230" stroke="#722ED1" stroke-width="1" stroke-dasharray="4,3" opacity="0.4" marker-end="url(#aP)"/>
+<rect x="720" y="260" width="180" height="42" rx="5" fill="#FFF" stroke="#722ED1" stroke-width="1" filter="url(#s)"/>
+<text x="810" y="278" text-anchor="middle" font-size="11" fill="#722ED1" font-weight="bold">生命周期阶段划分</text>
+<text x="810" y="294" text-anchor="middle" font-size="9" fill="#8C8C8C">Engaging/Disengaging</text>
+<line x1="720" y1="281" x2="660" y2="385" stroke="#722ED1" stroke-width="1" stroke-dasharray="4,3" opacity="0.4" marker-end="url(#aP)"/>
+<rect x="720" y="315" width="180" height="42" rx="5" fill="#FFF" stroke="#722ED1" stroke-width="1" filter="url(#s)"/>
+<text x="810" y="333" text-anchor="middle" font-size="11" fill="#722ED1" font-weight="bold">B2B / B2C 分离</text>
+<text x="810" y="349" text-anchor="middle" font-size="9" fill="#8C8C8C">&gt;$5K 企业采购判定</text>
+<line x1="720" y1="336" x2="660" y2="385" stroke="#722ED1" stroke-width="1" stroke-dasharray="4,3" opacity="0.4" marker-end="url(#aP)"/>
+<rect x="720" y="370" width="180" height="42" rx="5" fill="#FFF" stroke="#722ED1" stroke-width="1" filter="url(#s)"/>
+<text x="810" y="388" text-anchor="middle" font-size="11" fill="#722ED1" font-weight="bold">流失预警模型</text>
+<text x="810" y="404" text-anchor="middle" font-size="9" fill="#8C8C8C">Logistic AUC=0.807</text>
+<line x1="720" y1="391" x2="660" y2="500" stroke="#722ED1" stroke-width="1" stroke-dasharray="4,3" opacity="0.4" marker-end="url(#aP)"/>
+<rect x="720" y="425" width="180" height="42" rx="5" fill="#FFF" stroke="#722ED1" stroke-width="1" filter="url(#s)"/>
+<text x="810" y="443" text-anchor="middle" font-size="11" fill="#722ED1" font-weight="bold">生存分析 (K-M)</text>
+<text x="810" y="459" text-anchor="middle" font-size="9" fill="#8C8C8C">中位生存=0个月</text>
+<line x1="720" y1="446" x2="660" y2="500" stroke="#722ED1" stroke-width="1" stroke-dasharray="4,3" opacity="0.4" marker-end="url(#aP)"/>
+<rect x="720" y="480" width="180" height="42" rx="5" fill="#FFF" stroke="#722ED1" stroke-width="1" filter="url(#s)"/>
+<text x="810" y="498" text-anchor="middle" font-size="11" fill="#722ED1" font-weight="bold">LTV 预测模型</text>
+<text x="810" y="514" text-anchor="middle" font-size="9" fill="#8C8C8C">R²=0.40, 1.55x+186</text>
+<line x1="720" y1="501" x2="660" y2="500" stroke="#722ED1" stroke-width="1" stroke-dasharray="4,3" opacity="0.4" marker-end="url(#aP)"/>
+<rect x="20" y="697" width="660" height="80" rx="8" fill="#F0F0F0" stroke="#1F1F1F" stroke-width="1.5"/>
+<text x="30" y="715" font-size="11" fill="#1F1F1F" font-weight="bold">▼ 落地输出层</text>
+<rect x="35" y="725" width="195" height="42" rx="5" fill="#1F1F1F" filter="url(#s)"/>
+<text x="132" y="744" text-anchor="middle" font-size="11" fill="#FFF" font-weight="bold">策略优先级矩阵</text>
+<text x="132" y="760" text-anchor="middle" font-size="9" fill="#D9D9D9">高（30天）→ 中（1-3月）→ 低（3-6月）</text>
+<rect x="255" y="725" width="195" height="42" rx="5" fill="#1F1F1F" filter="url(#s)"/>
+<text x="352" y="744" text-anchor="middle" font-size="11" fill="#FFF" font-weight="bold">6维度监控看板</text>
+<text x="352" y="760" text-anchor="middle" font-size="9" fill="#D9D9D9">获客·复购·存量·价值·客单·衰退</text>
+<rect x="475" y="725" width="195" height="42" rx="5" fill="#1F1F1F" filter="url(#s)"/>
+<text x="572" y="744" text-anchor="middle" font-size="11" fill="#FFF" font-weight="bold">下一阶段迭代方向</text>
+<text x="572" y="760" text-anchor="middle" font-size="9" fill="#D9D9D9">模型升级·B2B独立·因果推断</text>
+<text x="470" y="810" text-anchor="middle" font-size="9" fill="#8C8C8C">CDNOW Analysis Framework · 2026-07-03 · V3.0</text>
+</svg>
